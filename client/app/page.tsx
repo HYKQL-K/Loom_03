@@ -11,7 +11,7 @@ export default function Home() {
 
   useEffect(() => {
     // Connect to server
-    socketRef.current = io('http://localhost:4000')
+    socketRef.current = io('http://localhost:4001')
 
     const socket = socketRef.current
 
